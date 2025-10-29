@@ -1,0 +1,18 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+*.eggs/
+dist/
+build/
+
+# Virtual environments and local tooling
+.venv/
+.env
+.python-version
+
+# IDE and editor folders
+.vscode/
+.idea/
